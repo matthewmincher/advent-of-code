@@ -1,0 +1,18 @@
+@testable import Solutions
+import Testing
+
+struct Year{{YEAR}}Day{{DAY}}Tests {
+    typealias Puzzle = Year{{YEAR}}.Day{{DAY}}
+
+    // Paste the example from the puzzle description.
+    let example = """
+        """
+
+    @Test func part1Example() {
+        #expect(Puzzle(input: example).part1() == 0)
+    }
+
+    @Test func part2Example() {
+        #expect(Puzzle(input: example).part2() == 0)
+    }
+}

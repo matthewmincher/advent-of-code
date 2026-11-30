@@ -1,4 +1,25 @@
-## Usage
+## Swift (2026 onwards)
+
+The `swift/` folder is a Swift package. Run everything from inside it:
+
+```
+cd swift
+./new-day.sh 3                      # scaffold 2026 day 3: solution, test, empty input, registry entry
+./new-day.sh 2022 1                 # or any past year
+swift test --filter Year2026Day03   # check against the example from the puzzle text
+swift run -c release aoc 3          # run both parts against Inputs/2026/day03.txt
+swift run -c release aoc 3 2        # just part 2
+swift run -c release aoc 2022 1     # a past year
+```
+
+- `Sources/AoCKit`: shared helpers: `Point`, `Direction`, `Grid<Cell>` (parses straight into a `Character`-backed enum), `.lines`, `.paragraphs`, `.ints`
+- `Sources/Solutions/<year>/Year<year>+DayNN.swift`: one `Year<year>.DayNN` type per day, conforming to `Day`
+- Inputs live in `swift/Inputs/<year>/dayNN.txt` and are gitignored
+- Always run real inputs with `-c release`. Debug builds are much slower.
+
+## TypeScript (2023–2025)
+
+### Usage
 
 ```
 npm start --part=Year.Day.Part
@@ -6,7 +27,7 @@ npm start --part=Year.Day.Part
 
 - E.g: To run year 2023, day 7, part 2 that would be `npm start --part=2023.7.2`
 
-## Util
+### Util
 
 > The `parseInput` function is already imported and called at the top of each file.
 

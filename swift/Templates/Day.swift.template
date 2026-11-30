@@ -1,0 +1,19 @@
+import AoCKit
+
+extension Year{{YEAR}} {
+    struct Day{{DAY}}: Day {
+        let lines: [Substring]
+
+        init(input: String) {
+            lines = input.lines
+        }
+
+        func part1() -> Int {
+            0
+        }
+
+        func part2() -> Int {
+            0
+        }
+    }
+}
