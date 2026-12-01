@@ -2,18 +2,20 @@ import AoCKit
 
 extension Year2026 {
     struct Day01: Day {
-        let lines: [Substring]
+        let counts: [Int: Int]
 
         init(input: String) {
-            lines = input.lines
+            let numbers = input.lines.map { Int($0)! }
+            
+            counts = numbers.reduce(into: [Int: Int](), {counts, number in counts[number, default: 0] += 1 })
         }
 
         func part1() -> Int {
-            0
+            return counts.sorted{ $0.value > $1.value}.prefix(3).map(\.key).reduce(1, *)
         }
 
         func part2() -> Int {
-            0
+            return counts.sorted{ $0.value < $1.value}.prefix(3).map(\.key).reduce(1, *)
         }
     }
 }
