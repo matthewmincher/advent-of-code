@@ -3,6 +3,6 @@ dist/
 **/input.txt
 .idea
 # Swift (2026+)
-swift/.build/
+.build/
 swift/.swiftpm/
 swift/Inputs/
