@@ -9,6 +9,7 @@ public enum Puzzles {
         case (2026, 1): Year2026.Day01.self
         case (2022, 1): Year2022.Day01.self
         case (2026, 2): Year2026.Day02.self
+        case (2026, 3): Year2026.Day03.self
         // new-day: insert above this line
         default: nil
         }
